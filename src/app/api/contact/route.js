@@ -27,6 +27,8 @@ export async function POST(request) {
         customerMessageId: notification?.customer?.id || null,
         ownerReason: notification?.owner?.reason || notification?.reason || null,
         ownerProviderErrorType: notification?.owner?.providerErrorType || null,
+        ownerProviderErrorCategory: notification?.owner?.providerErrorCategory || null,
+        configurationSummary: notification?.configurationSummary || null,
       },
     });
   } catch (error) {

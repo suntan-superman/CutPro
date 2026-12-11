@@ -15,6 +15,14 @@ function safeProviderErrorType(error) {
   return typeof candidate === "string" && /^[A-Za-z0-9_.-]{1,80}$/.test(candidate) ? candidate : "unknown";
 }
 
+function providerErrorCategory(error) {
+  const text = [error?.name, error?.message].filter(Boolean).join(" ").toLowerCase();
+  if (/reply[\s_-]*to/.test(text)) return "reply_to";
+  if (/\b(from|sender|domain)\b/.test(text)) return "from";
+  if (/\b(to|recipient|recipients)\b/.test(text)) return "recipient";
+  return "unknown";
+}
+
 export function parseNotificationRecipients(value) {
   const values = Array.isArray(value) ? value : String(value ?? "").split(/[;,]/);
   const recipients = values.map((item) => String(item ?? "").trim()).filter(Boolean);
@@ -36,11 +44,12 @@ async function attemptEmail(resend, payload) {
       id: result?.data?.id || null,
       reason: result?.error ? "provider_rejected" : null,
       providerErrorType: result?.error ? safeProviderErrorType(result.error) : null,
+      providerErrorCategory: result?.error ? providerErrorCategory(result.error) : null,
     };
   } catch (error) {
     // Do not expose provider diagnostics, recipient data, or credentials to the
     // customer-facing route. Persistence has already completed at this point.
-    return { sent: false, id: null, reason: "provider_unavailable", providerErrorType: safeProviderErrorType(error) };
+    return { sent: false, id: null, reason: "provider_unavailable", providerErrorType: safeProviderErrorType(error), providerErrorCategory: "unknown" };
   }
 }
 
@@ -49,6 +58,13 @@ export async function sendLeadNotifications(lead, { resendClient, config = {}, b
   const ownerEmails = parseNotificationRecipients(config.ownerEmails ?? config.ownerEmail);
   const from = config.from?.trim();
   const replyTo = config.replyTo?.trim();
+  const fromDomain = from.match(/<([^>]+)>$/)?.[1]?.split("@").pop()?.toLowerCase() || from.match(/^[^\s@]+@([^\s@]+)$/)?.[1]?.toLowerCase() || "";
+  const configurationSummary = {
+    ownerRecipientCount: ownerEmails.length,
+    fromConfigured: Boolean(from),
+    fromDomain,
+    replyToConfigured: Boolean(replyTo),
+  };
   if (!apiKey || !ownerEmails.length || !from || !resendClient) {
     console.error("CutPro lead notification skipped", {
       reason: "not_configured",
@@ -63,6 +79,7 @@ export async function sendLeadNotifications(lead, { resendClient, config = {}, b
       reason: "not_configured",
       owner: { sent: false, reason: "not_configured" },
       customer: lead.email ? { sent: false, reason: "not_configured" } : { sent: false, reason: "no_customer_email" },
+      configurationSummary,
     };
   }
   const business = brand || { name: "CutPro Tree Service", phoneDisplay: "", phoneHref: "/contact", canonicalUrl: "http://localhost:3000" };
@@ -113,6 +130,8 @@ export async function sendLeadNotifications(lead, { resendClient, config = {}, b
     customerMessageId: customerResult.id || null,
     customerReason: customerResult.reason,
     customerProviderErrorType: customerResult.providerErrorType || null,
+    ownerProviderErrorCategory: ownerResult.providerErrorCategory || null,
+    customerProviderErrorCategory: customerResult.providerErrorCategory || null,
   };
   if (ownerResult.sent && (!lead.email || customerResult.sent)) console.info("CutPro lead notification accepted", notificationLog);
   else console.error("CutPro lead notification failed", notificationLog);
@@ -124,5 +143,6 @@ export async function sendLeadNotifications(lead, { resendClient, config = {}, b
     // inspected them, without returning raw provider responses.
     ownerResult,
     customerResult,
+    configurationSummary,
   };
 }

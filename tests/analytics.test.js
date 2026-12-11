@@ -40,6 +40,12 @@ test("GA4 loads after consent and tracks only consented public paths and allowed
       [grantedConsent[2].ad_storage, grantedConsent[2].ad_user_data, grantedConsent[2].ad_personalization],
       ["denied", "denied", "denied"]
     );
+    assert.deepEqual([...browser.dataLayer[3]], ["set", {
+      send_page_view: false,
+      page_location: origin + "/",
+      page_referrer: "https://search.example",
+    }]);
+    assert.equal(browser.dataLayer[4][0], "js");
     assert.equal(eventCalls().length, 1);
     assert.deepEqual(eventCalls()[0], ["event", "page_view", {
       send_to: "G-TESTCUTPRO",

@@ -83,6 +83,8 @@ function loadTag(page) {
   window.gtag("consent", "default", consentSettings("denied"));
   window.gtag("consent", "update", consentSettings("granted"));
   window.gtag("set", "ads_data_redaction", true);
+  // Apply manual page-view and sanitized URL defaults before tag initialization.
+  window.gtag("set", { send_page_view: false, ...page });
   window.gtag("js", new Date());
   window.gtag("config", measurementId, {
     send_page_view: false,

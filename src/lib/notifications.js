@@ -15,7 +15,11 @@ export async function sendLeadNotifications(lead) {
   if (config.apiKey && ownerEmails.length && config.from) {
     try {
       resendClient = new Resend(config.apiKey);
-    } catch {
+    } catch (error) {
+      const errorType = error?.name || error?.code || "unknown";
+      console.error("CutPro Resend client initialization failed", {
+        errorType: typeof errorType === "string" && /^[A-Za-z0-9_.-]{1,80}$/.test(errorType) ? errorType : "unknown",
+      });
       resendClient = null;
     }
   }

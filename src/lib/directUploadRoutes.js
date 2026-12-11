@@ -52,12 +52,14 @@ export async function handleDirectUpload(request, purpose, action) {
           notificationStatus = {
             ownerSent: Boolean(notification.owner?.sent),
             customerSent: Boolean(notification.customer?.sent),
+            ownerMessageId: notification.owner?.id || null,
+            customerMessageId: notification.customer?.id || null,
           };
         }
       } catch {
         // Never turn a persisted lead into a failed submission because email is
         // unavailable. Do not return provider diagnostics to the browser.
-        notificationStatus = { ownerSent: false, customerSent: false };
+        notificationStatus = { ownerSent: false, customerSent: false, ownerMessageId: null, customerMessageId: null };
       }
     }
     return json({ ...result, ...(notificationStatus ? { notificationStatus } : {}) });

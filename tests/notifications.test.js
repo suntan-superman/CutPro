@@ -59,6 +59,7 @@ test("owner and customer messages use the verified sender, optional Reply-To, an
   assert.equal(result.sent, true);
   assert.equal(result.owner.sent, true);
   assert.equal(result.customer.sent, true);
+  assert.equal(result.owner.providerErrorType, null);
   assert.equal(resend.calls.length, 2);
   for (const message of resend.calls) {
     assert.equal(message.from, config.from);
@@ -90,6 +91,15 @@ test("invalid owner recipient lists fail closed", async () => {
   const result = await sendLeadNotifications(lead, { resendClient: resend, config: { ...config, ownerEmail: "owner@example.com,not-an-email" }, brand });
   assert.equal(result.reason, "not_configured");
   assert.equal(resend.calls.length, 0);
+});
+
+test("provider rejection preserves a sanitized error type without exposing diagnostics", async () => {
+  const resend = fakeResend({ ownerError: true });
+  const result = await sendLeadNotifications(lead, { resendClient: resend, config, brand });
+  assert.equal(result.owner.sent, false);
+  assert.equal(result.owner.reason, "provider_rejected");
+  assert.equal(result.owner.providerErrorType, "provider_error");
+  assert.equal(Object.hasOwn(result.owner, "message"), false);
 });
 
 test("owner failure does not prevent the customer acknowledgement attempt", async () => {

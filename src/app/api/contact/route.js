@@ -15,7 +15,18 @@ export async function POST(request) {
     const validation = validateContact(input);
     if (!validation.valid) return NextResponse.json({ message: "Review the highlighted information.", errors: validation.errors }, { status: 422 });
     const result = await createLead(validation.data, "contact");
-    return NextResponse.json({ ok: true, reference: result.lead.reference, duplicate: result.duplicate });
+    const notification = result.notification;
+    return NextResponse.json({
+      ok: true,
+      reference: result.lead.reference,
+      duplicate: result.duplicate,
+      notificationStatus: {
+        ownerSent: Boolean(notification?.owner?.sent),
+        customerSent: Boolean(notification?.customer?.sent),
+        ownerMessageId: notification?.owner?.id || null,
+        customerMessageId: notification?.customer?.id || null,
+      },
+    });
   } catch (error) {
     const setupError = error.message?.includes("not configured");
     if (!setupError) console.error("Contact submission failed", error);

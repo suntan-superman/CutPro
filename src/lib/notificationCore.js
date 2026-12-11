@@ -9,6 +9,12 @@ function escapeHtml(value) {
 
 const EMAIL_ADDRESS_PATTERN = /^[^\s@,;]+@[^\s@,;]+\.[^\s@,;]+$/;
 
+function safeProviderErrorType(error) {
+  const status = Number.isInteger(error?.statusCode) ? `status_${error.statusCode}` : "";
+  const candidate = error?.name || error?.code || status;
+  return typeof candidate === "string" && /^[A-Za-z0-9_.-]{1,80}$/.test(candidate) ? candidate : "unknown";
+}
+
 export function parseNotificationRecipients(value) {
   const values = Array.isArray(value) ? value : String(value ?? "").split(/[;,]/);
   const recipients = values.map((item) => String(item ?? "").trim()).filter(Boolean);
@@ -29,11 +35,12 @@ async function attemptEmail(resend, payload) {
       sent: !result?.error,
       id: result?.data?.id || null,
       reason: result?.error ? "provider_rejected" : null,
+      providerErrorType: result?.error ? safeProviderErrorType(result.error) : null,
     };
-  } catch {
+  } catch (error) {
     // Do not expose provider diagnostics, recipient data, or credentials to the
     // customer-facing route. Persistence has already completed at this point.
-    return { sent: false, id: null, reason: "provider_unavailable" };
+    return { sent: false, id: null, reason: "provider_unavailable", providerErrorType: safeProviderErrorType(error) };
   }
 }
 
@@ -43,6 +50,14 @@ export async function sendLeadNotifications(lead, { resendClient, config = {}, b
   const from = config.from?.trim();
   const replyTo = config.replyTo?.trim();
   if (!apiKey || !ownerEmails.length || !from || !resendClient) {
+    console.error("CutPro lead notification skipped", {
+      reason: "not_configured",
+      resendKeyConfigured: Boolean(apiKey),
+      ownerRecipientCount: ownerEmails.length,
+      fromConfigured: Boolean(from),
+      replyToConfigured: Boolean(replyTo),
+      resendClientInitialized: Boolean(resendClient),
+    });
     return {
       sent: false,
       reason: "not_configured",
@@ -87,6 +102,20 @@ export async function sendLeadNotifications(lead, { resendClient, config = {}, b
       html: `<p><strong>${business.name}</strong></p><p>Hi ${escapeHtml(lead.first_name)},</p><p>We received your estimate request and saved it as <strong>${escapeHtml(lead.reference)}</strong>. This confirms receipt only; it does not schedule an appointment or confirm availability.</p><p>Requested service: <strong>${escapeHtml(Array.isArray(lead.services) ? lead.services.join(", ") : lead.services)}</strong></p><p>CutPro will use the contact details you provided to follow up. If the situation changes or is urgent, call <a href="${business.phoneHref}">${business.phoneDisplay}</a>.</p><p>Website: cutprotree.com</p><p>Thank you,<br>${business.name}</p>`,
     });
   }
+  const notificationLog = {
+    ownerRecipientCount: ownerEmails.length,
+    ownerSent: ownerResult.sent,
+    ownerMessageId: ownerResult.id,
+    ownerReason: ownerResult.reason,
+    ownerProviderErrorType: ownerResult.providerErrorType,
+    customerEmailProvided: Boolean(lead.email),
+    customerSent: customerResult.sent,
+    customerMessageId: customerResult.id || null,
+    customerReason: customerResult.reason,
+    customerProviderErrorType: customerResult.providerErrorType || null,
+  };
+  if (ownerResult.sent && (!lead.email || customerResult.sent)) console.info("CutPro lead notification accepted", notificationLog);
+  else console.error("CutPro lead notification failed", notificationLog);
   return {
     sent: ownerResult.sent && (!lead.email || customerResult.sent),
     owner: ownerResult,

@@ -60,7 +60,10 @@ try {
   assert.equal(response.status(), 200);
   assert.equal(result.ok, true);
   assert.match(result.reference, /^CP-\d{8}-[A-F0-9]+$/);
-  assert.deepEqual(result.notificationStatus, { ownerSent: true, customerSent: true }, "Both Resend send attempts must be accepted after persistence.");
+  assert.equal(result.notificationStatus?.ownerSent, true, "Resend must accept the owner notification after persistence.");
+  assert.equal(result.notificationStatus?.customerSent, true, "Resend must accept the customer acknowledgement after persistence.");
+  assert.match(result.notificationStatus?.ownerMessageId || "", /^[A-Za-z0-9_-]+$/, "The owner Resend message ID must be returned for certification.");
+  assert.match(result.notificationStatus?.customerMessageId || "", /^[A-Za-z0-9_-]+$/, "The customer Resend message ID must be returned for certification.");
   await page.locator(".form-success").waitFor();
   assert.deepEqual(browserErrors, []);
 

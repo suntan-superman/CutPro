@@ -132,7 +132,7 @@ test("missing customer email still sends the owner notification", async () => {
 
 test("unconfigured email returns safely without attempting delivery", async () => {
   const resend = fakeResend();
-  const result = await sendLeadNotifications(lead, { resendClient: resend, config: { apiKey: "", ownerEmail: "", from: "" }, brand });
+  const result = await sendLeadNotifications(lead, { resendClient: resend, config: { apiKey: "", ownerEmail: "" }, brand });
   assert.equal(result.sent, false);
   assert.equal(result.reason, "not_configured");
   assert.equal(resend.calls.length, 0);

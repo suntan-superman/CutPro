@@ -56,7 +56,7 @@ async function attemptEmail(resend, payload) {
 export async function sendLeadNotifications(lead, { resendClient, config = {}, brand } = {}) {
   const apiKey = config.apiKey;
   const ownerEmails = parseNotificationRecipients(config.ownerEmails ?? config.ownerEmail);
-  const from = config.from?.trim();
+  const from = config.from?.trim() || "";
   const replyTo = config.replyTo?.trim();
   const fromDomain = from.match(/<([^>]+)>$/)?.[1]?.split("@").pop()?.toLowerCase() || from.match(/^[^\s@]+@([^\s@]+)$/)?.[1]?.toLowerCase() || "";
   const configurationSummary = {

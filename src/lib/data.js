@@ -3,6 +3,7 @@ import { createServiceClient } from "@/lib/supabase/server";
 import { requireAdmin } from "@/lib/adminAuthorization";
 import { LEAD_STATUSES } from "@/data/adminOptions";
 import { readCompanyContent } from "@/lib/companyContent";
+import { galleryAltText } from "@/lib/galleryAlt";
 
 export async function getCompanyContent() {
   return (await readCompanyContent(createServiceClient({ timeoutMs: 5000 }))).content;
@@ -26,7 +27,7 @@ export async function getPublicGallery({ featured = false, teamPhoto = false, li
   if (teamPhoto) query = query.eq("team_photo", true);
   if (serviceSlug) query = query.eq("service_slug", serviceSlug);
   const { data, error } = await query;
-  return error ? [] : data;
+  return error ? [] : data.map((photo) => ({ ...photo, alt_text: galleryAltText(photo) }));
 }
 
 export async function getPublicTestimonials({ featured = false, limit = 6 } = {}) {

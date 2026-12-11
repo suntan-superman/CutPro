@@ -8,7 +8,9 @@ export const business = {
   shortName: "CUTPRO",
   ...getBusinessPhone(configuredPhone),
   email: null,
-  canonicalUrl: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
+  canonicalUrl: process.env.NODE_ENV === "production"
+    ? "https://cutprotree.com"
+    : process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
   tagline: "Professional Tree Care in Bakersfield & Surrounding Areas",
   summary:
     "CUTPRO Tree Service provides tree trimming, tree removal, stump grinding, emergency tree service, trash hauling, and fence building in Bakersfield and surrounding areas.",

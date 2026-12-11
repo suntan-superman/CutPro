@@ -12,6 +12,9 @@ export const metadata = {
   description: business.summary,
   applicationName: business.name,
   formatDetection: { telephone: false },
+  ...(process.env.GOOGLE_SITE_VERIFICATION?.trim()
+    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION.trim() } }
+    : {}),
 };
 
 export const viewport = {

@@ -14,7 +14,7 @@ export default function Footer() {
         </div>
         <div>
           <h2>Explore</h2>
-          <ul>{primaryNavigation.map((item) => <li key={item.href}><Link href={item.href}>{item.label}</Link></li>)}</ul>
+          <ul>{primaryNavigation.map((item) => <li key={item.href}><Link href={item.href}>{item.label}</Link></li>)}<li><Link href="/articles">Tree Care Guides</Link></li></ul>
         </div>
         <div>
           <h2>Services</h2>

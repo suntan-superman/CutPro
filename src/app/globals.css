@@ -506,3 +506,17 @@ fieldset { margin: 26px 0; padding: 0; border: 0; }
 @media (max-width: 760px) {
   .admin-app { margin-bottom: -64px; padding-bottom: 64px; }.admin-sidebar { top: 58px; width: min(85vw, 300px); transform: translateX(-105%); transition: transform .2s ease; box-shadow: 20px 0 60px rgba(0,0,0,.22); }.admin-sidebar.open { transform: translateX(0); }.admin-main { margin-left: 0; }.admin-mobile-header { position: sticky; top: 0; z-index: 75; display: flex; min-height: 58px; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 14px; background: var(--forest-950); color: white; }.admin-mobile-header button { display: grid; border: 0; place-items: center; background: transparent; color: white; }.admin-mobile-header strong { font-size: .78rem; }.admin-mobile-header a { color: var(--leaf-400); font-size: .72rem; font-weight: 800; }.admin-content { width: min(100% - 28px, 1180px); padding: 35px 0 75px; }.admin-page-header { align-items: start; flex-direction: column; }.admin-stat-grid { grid-template-columns: 1fr 1fr; }.lead-filters { grid-template-columns: 1fr; }.lead-table-card { overflow-x: auto; }.detail-list { grid-template-columns: 1fr; }.lead-photo-grid { grid-template-columns: 1fr 1fr; }.admin-card { padding: 19px; }.admin-media-card > img { height: 220px; }
 }
+
+
+.article-width { max-width: 760px; }
+.article-cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+.article-byline { font-size: .88rem; }
+.article-width .breadcrumbs [aria-current="page"] { color: var(--forest-800); }
+.article-body { padding-block: clamp(36px, 7vw, 82px); }
+.article-body > :where(section, nav) { margin-block-start: clamp(32px, 6vw, 56px); }
+.article-body h2, .article-links h2 { margin: 0 0 14px; color: var(--forest-950); font: 700 clamp(1.5rem, 4vw, 2.25rem)/1.16 Georgia, serif; }
+.article-body ul, .article-links ul { padding-inline-start: 1.3em; list-style: disc; }
+.article-body li + li, .article-links li + li { margin-block-start: .45rem; }
+.article-body a:not(.button), .article-links a { color: var(--forest-700); text-decoration: underline; text-underline-offset: .17em; }
+.article-resource-links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
+.article-contact { padding: clamp(20px, 5vw, 34px); border-radius: 6px; }

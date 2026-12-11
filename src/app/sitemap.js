@@ -1,9 +1,20 @@
-import { business } from "@/data/business";
+import { articles, articlePath } from "@/data/articles";
 import { services } from "@/data/services";
 import { serviceAreas } from "@/data/serviceAreas";
+import { absoluteUrl } from "@/lib/seo";
 
 export default function sitemap() {
-  const paths = ["", "/services", "/service-areas", "/about", "/gallery", "/free-estimate", "/contact", "/privacy", "/terms", ...services.map((item) => `/services/${item.slug}`), ...serviceAreas.map((item) => `/service-areas/${item.slug}`)];
-  return paths.map((path) => ({ url: new URL(path || "/", business.canonicalUrl).toString(), lastModified: new Date(), changeFrequency: path === "" ? "weekly" : "monthly", priority: path === "" ? 1 : path === "/free-estimate" ? 0.9 : 0.7 }));
+  const paths = [
+    "/", "/services", "/service-areas", "/about", "/gallery", "/free-estimate",
+    "/contact", "/privacy", "/terms", "/articles",
+    ...services.map(({ slug }) => `/services/${slug}`),
+    ...serviceAreas.map(({ slug }) => `/service-areas/${slug}`),
+  ];
+  return [
+    ...paths.map((path) => ({ url: absoluteUrl(path) })),
+    ...articles.map((article) => ({
+      url: absoluteUrl(articlePath(article)),
+      lastModified: article.published,
+    })),
+  ];
 }
-

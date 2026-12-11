@@ -4,11 +4,24 @@ export function absoluteUrl(path = "/") {
   return new URL(path, business.canonicalUrl).toString();
 }
 
-export function createMetadata({ title, description, path = "/", image }) {
+export const socialImage = {
+  path: "/social/tree-service.jpg",
+  width: 1024,
+  height: 683,
+  alt: "Workers clearing a cut tree beside a wood chipper",
+};
+
+export function businessEntityId() {
+  return absoluteUrl("/#business");
+}
+
+export function createMetadata({ title, description, path = "/", type = "website", publishedTime }) {
   const fullTitle = title.includes(business.name)
     ? title
     : `${title} | ${business.name}`;
   const canonical = absoluteUrl(path);
+  const { path: imagePath, ...imageAttributes } = socialImage;
+  const image = { url: absoluteUrl(imagePath), ...imageAttributes };
 
   return {
     title:
@@ -23,13 +36,15 @@ export function createMetadata({ title, description, path = "/", image }) {
       url: canonical,
       siteName: business.name,
       locale: "en_US",
-      type: "website",
-      ...(image ? { images: [{ url: absoluteUrl(image) }] } : {}),
+      type,
+      ...(publishedTime ? { publishedTime } : {}),
+      images: [image],
     },
     twitter: {
-      card: image ? "summary_large_image" : "summary",
+      card: "summary_large_image",
       title: fullTitle,
       description,
+      images: [image],
     },
   };
 }
@@ -38,9 +53,11 @@ export function localBusinessJsonLd(settings = {}) {
   const hours = settings.business_hours || business.hours;
   return {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": "LocalBusiness",
+    "@id": businessEntityId(),
     name: business.name,
-    url: business.canonicalUrl,
+    url: absoluteUrl(),
+    image: absoluteUrl(socialImage.path),
     ...(business.phoneE164 ? { telephone: business.phoneE164 } : {}),
     description: business.summary,
     areaServed: business.areaServed.map((name) => ({
@@ -50,6 +67,22 @@ export function localBusinessJsonLd(settings = {}) {
     ...(business.address ? { address: business.address } : {}),
     ...(hours ? { openingHours: hours } : {}),
     ...(business.socialLinks.length ? { sameAs: business.socialLinks } : {}),
+  };
+}
+
+export function articleJsonLd(article, path) {
+  const url = absoluteUrl(path);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${url}#article`,
+    mainEntityOfPage: url,
+    headline: article.title,
+    description: article.description,
+    datePublished: article.published,
+    image: absoluteUrl(socialImage.path),
+    author: { "@type": "Organization", name: business.name, url: absoluteUrl() },
+    publisher: { "@id": businessEntityId() },
   };
 }
 

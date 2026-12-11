@@ -1,0 +1,219 @@
+export const articles = [
+  {
+    "slug": "best-time-to-trim-trees-bakersfield",
+    "title": "When Is the Best Time to Trim Trees in Bakersfield, California?",
+    "description": "Learn when to schedule tree trimming in Bakersfield, how species and summer heat affect pruning, and when damaged branches need a prompt professional assessment.",
+    "published": "2026-12-11",
+    "intro": "Winter is a sensible starting point for routine structural pruning on many deciduous trees in Bakersfield. First identify the tree and the reason for the work. A cherry tree with a disease risk, a shade tree under heat stress, and a split branch over a driveway call for different decisions.",
+    "sections": [
+      {
+        "title": "Use winter as a starting point for routine work",
+        "paragraphs": [
+          "Kern County UC Cooperative Extension lists pruning fruit and shade trees in December and January on its Bakersfield landscape calendar. After many deciduous trees drop their leaves, the branch structure is easier to see. That makes it a good time to evaluate crowded or crossing limbs and plan which cuts will make a lasting difference.",
+          "An annual hard cut is rarely a useful default. Tell the crew what you want to accomplish, such as clearance above a walkway or better structure on a young tree, so the amount of pruning matches the goal."
+        ]
+      },
+      {
+        "title": "Identify the tree before choosing a date",
+        "paragraphs": [
+          "Many deciduous shade trees and some deciduous fruit trees can be pruned during dormancy. Fruit trees may also be managed at other times for a particular goal, such as controlling vigorous shoot growth. For an ornamental tree grown for its spring bloom, ask whether it flowers on wood formed the prior year. Pruning before bloom can remove those flower buds.",
+          "Apricot and cherry trees illustrate an important exception. UC Integrated Pest Management recommends summer pruning for those hosts in inland areas when managing Eutypa dieback risk. Ask about species, health, and disease before applying that advice to a particular tree. Evergreen trees also need a species-specific plan, since a leaf-drop schedule does not apply."
+        ]
+      },
+      {
+        "title": "Protect the canopy through Bakersfield’s hot, dry summer",
+        "paragraphs": [
+          "National Weather Service climate records show Bakersfield’s hot, low-rainfall summers. A tree above asphalt, a south-facing wall, or a dry strip along a driveway can face additional heat and water stress. Heavy pruning can remove leaf area and expose previously shaded bark just when the tree is under strain.",
+          "If leaves are scorching, dropping early, or dying back at branch tips, ask for an assessment before scheduling a major reshape. Check whether irrigation is reaching the root zone and whether pavement, soil compaction, or recent work has changed site conditions. A species-specific cut or hazard may still call for attention in summer."
+        ]
+      },
+      {
+        "title": "Treat dead, damaged, and hazardous branches separately",
+        "paragraphs": [
+          "A broken branch hanging over a play area, a split limb above a driveway, or deadwood over a commercial entrance should be assessed promptly. Keep people out of the area. A professional can evaluate whether the concern is limited to one branch or reflects a larger structural problem.",
+          "Never cut or touch a tree or branch in contact with or near an energized line. Keep clear and call the electric utility. If there is an immediate threat to life, call emergency services. Avoid ladder or climbing work for any large or high limb."
+        ],
+        "resources": [
+          "signs-a-tree-may-need-removal"
+        ]
+      },
+      {
+        "title": "Avoid common pruning mistakes",
+        "bullets": [
+          "Taking too much of the live canopy in one visit. Plan work around the tree’s condition and spread nonurgent work out when appropriate.",
+          "Topping a mature tree to control height. Large heading cuts can encourage weak shoots and create future problems.",
+          "Leaving long stubs or making flush cuts against the trunk. A properly placed cut preserves the branch collar.",
+          "Pruning every tree by the same calendar. Species, flowering, fruit production, disease risk, and weather can change the timing.",
+          "Treating a large overhead limb like a small garden cut. Nearby structures, people, and lines make access and safe handling part of the job."
+        ]
+      },
+      {
+        "title": "When to bring in a professional",
+        "paragraphs": [
+          "Request a site review if branches are high, heavy, over structures, or close to a busy walkway, or if you see cracking, decay, or a sudden change in the canopy. From a safe location, note what changed, when it happened, and what sits beneath the branches. A photo taken from clear ground can help explain the concern.",
+          "CutPro’s tree trimming service starts with the clearance, appearance, or maintenance issue and the conditions at the property."
+        ],
+        "resources": [
+          "tree-trimming"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Which months are usually good for routine pruning in Bakersfield?",
+        "December and January are reasonable starting points for many dormant deciduous shade trees. Confirm the species, condition, and reason for pruning before booking."
+      ],
+      [
+        "Can trees be trimmed in summer?",
+        "Yes, when there is a specific reason, including certain species and disease considerations or a safety issue. For routine work on a heat-stressed shade tree, ask about postponing heavy pruning."
+      ],
+      [
+        "Should I wait for winter to deal with a broken or dead limb?",
+        "Get a prompt assessment if the limb could fall where people, vehicles, or structures are exposed. Keep people clear while you arrange help."
+      ],
+      [
+        "Does every fruit tree use the same pruning schedule?",
+        "No. An apple tree and an apricot or cherry can have different timing needs. Confirm the species and whether the priority is structure, fruiting, or disease prevention."
+      ],
+      [
+        "Can I trim a branch close to a power line?",
+        "Keep clear and contact your electric utility. Do not use a saw, ladder, pole tool, or any other equipment near the branch or line."
+      ]
+    ],
+    "sources": [
+      [
+        "UC Cooperative Extension, Kern County landscape calendar",
+        "https://ucanr.edu/county/kern-county/schedule-cultural-practices-landscape-horticulture"
+      ],
+      [
+        "National Weather Service, Bakersfield climate records",
+        "https://www.weather.gov/hnx/bflmain"
+      ],
+      [
+        "UC IPM, landscape pruning",
+        "https://ipm.ucanr.edu/home-and-landscape/pruning/"
+      ],
+      [
+        "UC IPM, Eutypa dieback and pruning timing",
+        "https://ipm.ucanr.edu/home-and-landscape/eutypa-dieback/"
+      ],
+      [
+        "UC Agriculture and Natural Resources, tree care during heat spikes",
+        "https://ucanr.edu/blog/fresno-gardening-green/article/when-there-are-summer-heat-spikes-trees-need-more-water"
+      ]
+    ],
+    "cta": "Contact CutPro Tree Service to discuss your tree trimming needs."
+  },
+  {
+    "slug": "signs-a-tree-may-need-removal",
+    "title": "7 Signs a Tree May Need to Be Removed From Your Property",
+    "description": "Learn seven signs that a tree on a Bakersfield or Kern County property needs assessment, plus alternatives to removal, permit checks, and ways to protect the site.",
+    "published": "2026-12-11",
+    "intro": "A damaged or declining tree can be a concern at a home, rental property, or business. What matters is how the tree is changing, what could be struck if it fails, and whether the risk can be reduced. The signs below warrant a closer look. A professional assessment may find that pruning, treatment, or a different site plan is enough.",
+    "sections": [
+      {
+        "title": "1. Extensive dead or dying branches",
+        "paragraphs": [
+          "A few dead twigs are different from large dead limbs across the canopy or a crown that is thinning rapidly. Leaf loss outside the tree’s usual seasonal pattern, or repeated dieback alongside an irrigated Bakersfield yard, is worth documenting. Heat, water problems, pests, or disease may contribute. A professional can assess whether selective pruning and addressing the underlying cause are appropriate."
+        ]
+      },
+      {
+        "title": "2. Significant trunk cracks or structural damage",
+        "paragraphs": [
+          "Look from a safe distance for a fresh split, a crack where major stems meet, or a wound after equipment or a vehicle hit the trunk. Note whether the crack is widening or whether part of the crown has shifted. If the affected area could reach a driveway, storefront, or occupied building, restrict access and request an assessment promptly."
+        ]
+      },
+      {
+        "title": "3. A sudden lean or signs of root instability",
+        "paragraphs": [
+          "Trees can grow with a longstanding lean. A new or increasing lean, especially alongside lifted soil, a gap around the trunk, or visibly torn roots, calls for prompt attention. Keep people and vehicles clear of the area the tree could reach. Tell the professional whether you noticed the change after rain, wind, excavation, or irrigation work."
+        ]
+      },
+      {
+        "title": "4. Advanced decay or fungal growth",
+        "paragraphs": [
+          "Shelf-shaped fungi at the base or trunk, soft or crumbling wood, and cavities can point to decay. A leafy canopy does not rule out weakened wood. Fungal growth alone does not tell you how much sound wood remains, so leave the assessment to a qualified professional."
+        ]
+      },
+      {
+        "title": "5. Severe storm damage",
+        "paragraphs": [
+          "After strong winds or a storm, watch for hanging limbs, a broken main stem, or a tree that has shifted at the roots. A broken limb may be removable while the rest of the tree can stay. If a tree or branch touches a power line, keep away, keep others clear, and contact the electric utility. Call emergency services for an immediate threat to life."
+        ]
+      },
+      {
+        "title": "6. Root damage from construction",
+        "paragraphs": [
+          "A trench for irrigation, utility work, or a new driveway can sever roots. Repeated equipment traffic can compact soil, and grading can change drainage. Damage can affect stability and may not show in the canopy right away. Share when and where the work happened so the assessment can consider which roots and soil may have been affected."
+        ]
+      },
+      {
+        "title": "7. Structural conflicts with buildings or infrastructure",
+        "paragraphs": [
+          "A limb rubbing a roof, roots lifting a sidewalk, or a tree crowding a planned addition may call for a change. Identify the actual conflict before choosing removal. Targeted pruning or a change to a paving or construction plan may help. Root cutting can affect stability and should be assessed before work begins."
+        ]
+      },
+      {
+        "title": "Plan an assessment, check permits, and protect the site",
+        "paragraphs": [
+          "A qualified professional can examine the trunk, crown, root area, access, and potential impact on people or property. Ask what could be retained and what would need to change to reduce risk. Depending on the findings, alternatives may include removing a damaged limb, treating an identified problem, or changing site use.",
+          "Before work, confirm who owns the tree and who controls any nearby street, sidewalk, or public right of way. For a site within city limits, check with the City of Bakersfield. For activity in a county-maintained road right of way, contact Kern County Public Works about road permits. Requirements depend on the location and scope.",
+          "If removal is appropriate, discuss gate and equipment access, protection for paving, roofs and fences, pedestrian or vehicle access, and how debris will be handled. Ask whether stump work is included. For a commercial property, agree on how to keep tenants and customers clear of the work area."
+        ],
+        "resources": [
+          "tree-removal",
+          "tree-trimming"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Does one warning sign mean I need tree removal?",
+        "No. The importance of a sign depends on the tree’s condition, how quickly it is changing, and what could be hit. An assessment may identify a way to retain the tree."
+      ],
+      [
+        "What signs are most urgent?",
+        "A sudden lean with disturbed soil, a fresh split in a main stem, or a large hanging branch over an occupied area warrants prompt attention. Keep people away and call the utility for anything involving electrical lines."
+      ],
+      [
+        "Can pruning be an alternative to removal?",
+        "Yes, when removing a damaged limb or reducing a specific risk leaves a tree that can reasonably be retained. A professional should assess whether the issue affects the trunk or roots as well."
+      ],
+      [
+        "Do I need a permit in Bakersfield or Kern County?",
+        "Check with the agency responsible for the location and work area. A public tree, work in a road right of way, or a project affecting a sidewalk or traffic can raise different questions from work entirely on private property."
+      ],
+      [
+        "What should I share when I request an assessment?",
+        "From a safe position, note where the tree sits, what changed and when, nearby buildings or lines, and access constraints. A wide photo can help if you can take it without entering the affected area."
+      ]
+    ],
+    "sources": [
+      [
+        "International Society of Arboriculture, managing hazards and risk",
+        "https://www.treesaregood.org/Tree-Owner-Resources/Managing-Hazards-and-Risk"
+      ],
+      [
+        "UC IPM, wood decay fungi in landscape trees",
+        "https://ipm.ucanr.edu/home-and-landscape/wood-decay-fungi-in-landscape-trees/"
+      ],
+      [
+        "City of Bakersfield, licenses and permits",
+        "https://www.bakersfieldcity.us/licenses-permits"
+      ],
+      [
+        "Kern County Public Works, road permits",
+        "https://www.kernpublicworks.com/services/transportation/road-permits"
+      ]
+    ],
+    "cta": "Contact CutPro Tree Service to discuss your tree concerns."
+  }
+];
+
+export function getArticle(slug) {
+  return articles.find((article) => article.slug === slug);
+}
+
+export function articlePath(article) {
+  return `/articles/${article.slug}`;
+}

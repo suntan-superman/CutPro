@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { business } from "@/data/business";
 import { getService, services } from "@/data/services";
 import { sharedFaqs } from "@/data/faqs";
-import { absoluteUrl, breadcrumbJsonLd, createMetadata, faqJsonLd } from "@/lib/seo";
+import { articles, articlePath } from "@/data/articles";
+import { absoluteUrl, breadcrumbJsonLd, businessEntityId, createMetadata, faqJsonLd } from "@/lib/seo";
 import { CheckIcon, PhoneIcon } from "@/components/ui/Icons";
 import JsonLd from "@/components/ui/JsonLd";
 import MediaPlaceholder from "@/components/ui/MediaPlaceholder";
@@ -34,14 +35,16 @@ export default async function ServicePage({ params }) {
   const photos = await getPublicGallery({ serviceSlug: service.slug, limit: 6 });
   const displayPhotos = photos.length ? photos : service.defaultPhoto ? [service.defaultPhoto] : [];
   const related = services.filter((item) => item.slug !== slug).slice(0, 3);
+  const guides = articles.filter((article) => article.sections.some((section) => section.resources?.includes(slug)));
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: service.name,
     description: service.shortDescription,
     url: absoluteUrl(`/services/${slug}`),
-    provider: { "@type": "ProfessionalService", name: business.name, ...(business.phoneE164 ? { telephone: business.phoneE164 } : {}) },
-    areaServed: "Bakersfield, California",
+    serviceType: service.name,
+    provider: { "@id": businessEntityId() },
+    areaServed: business.areaServed.map((name) => ({ "@type": "AdministrativeArea", name })),
   };
   return (
     <>
@@ -62,6 +65,7 @@ export default async function ServicePage({ params }) {
       <section className="section section-cream"><div className="shell"><div className="section-heading"><p className="eyebrow">CutPro&apos;s approach</p><h2>What happens before the work.</h2></div><div className="process-grid compact-process">{service.approach.map((item, index) => <article key={item}><span>0{index + 1}</span><p>{item}</p></article>)}</div></div></section>
       <section className="section"><div className="shell"><div className="section-heading"><p className="eyebrow">Related services</p><h2>More ways to clear the next task.</h2></div><div className="related-grid">{related.map((item) => <Link href={`/services/${item.slug}`} key={item.slug}><span>{item.name}</span><small>{item.shortDescription}</small><strong>Learn more →</strong></Link>)}</div></div></section>
       <section className="section section-cream"><div className="shell grid-two faq-layout"><div className="section-heading"><p className="eyebrow">Questions</p><h2>Useful details before you request an estimate.</h2></div><div className="faq-list">{sharedFaqs.map((faq) => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</div></div></section>
+      {guides.length > 0 && <section className="section section-tight"><div className="shell article-links"><h2>Tree care guides</h2><ul>{guides.map((guide) => <li key={guide.slug}><Link href={articlePath(guide)}>{guide.title}</Link></li>)}</ul></div></section>}
       <CallToAction title={`Tell CutPro about your ${service.name.toLowerCase()} project.`} />
     </>
   );

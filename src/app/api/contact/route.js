@@ -25,6 +25,8 @@ export async function POST(request) {
         customerSent: Boolean(notification?.customer?.sent),
         ownerMessageId: notification?.owner?.id || null,
         customerMessageId: notification?.customer?.id || null,
+        ownerReason: notification?.owner?.reason || notification?.reason || null,
+        ownerProviderErrorType: notification?.owner?.providerErrorType || null,
       },
     });
   } catch (error) {

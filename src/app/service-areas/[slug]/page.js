@@ -12,7 +12,7 @@ export function generateStaticParams() { return serviceAreas.map(({ slug }) => (
 
 export async function generateMetadata({ params }) {
   const { slug } = await params; const area = getServiceArea(slug); if (!area) return {};
-  return createMetadata({ title: area.title, description: area.description, path: `/service-areas/${slug}` });
+  return createMetadata({ title: `${area.name} Tree Service Coverage`, description: area.description, path: `/service-areas/${slug}` });
 }
 
 export default async function ServiceAreaPage({ params }) {

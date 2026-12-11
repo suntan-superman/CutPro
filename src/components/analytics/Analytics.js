@@ -1,40 +1,63 @@
 "use client";
 
-import Script from "next/script";
-import { useEffect } from "react";
-import { usePathname, useSearchParams } from "next/navigation";
-import { trackEvent } from "@/lib/analytics";
+import Link from "next/link";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { usePathname } from "next/navigation";
+import {
+  getAnalyticsPreference,
+  measurementId,
+  openPreferencesEvent,
+  setAnalyticsPreference,
+  subscribeToAnalyticsPreference,
+  syncAnalyticsPage,
+  trackEvent,
+} from "@/lib/analytics";
 
-export default function Analytics() {
-  const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+const serverPreference = () => null;
+
+export default function Analytics({ origin, publicPaths }) {
   const pathname = usePathname();
-  const searchParams = useSearchParams();
+  const preference = useSyncExternalStore(subscribeToAnalyticsPreference, getAnalyticsPreference, serverPreference);
+  const [reviewing, setReviewing] = useState(false);
+
+  useEffect(() => {
+    syncAnalyticsPage(pathname, origin, publicPaths);
+  }, [pathname, origin, publicPaths, preference]);
 
   useEffect(() => {
     if (!measurementId) return;
-    window.gtag?.("config", measurementId, {
-      page_path: `${pathname}${searchParams.toString() ? `?${searchParams}` : ""}`,
-    });
-  }, [measurementId, pathname, searchParams]);
-
-  useEffect(() => {
+    const openPreferences = () => setReviewing(true);
     const onClick = (event) => {
-      const link = event.target.closest("[data-phone-cta]");
-      if (link) trackEvent("phone_cta", { link_url: link.href });
+      if (event.target instanceof Element && event.target.closest('a[data-phone-cta][href^="tel:"]')) {
+        trackEvent("phone_click");
+      }
     };
+
+    window.addEventListener(openPreferencesEvent, openPreferences);
     document.addEventListener("click", onClick);
-    return () => document.removeEventListener("click", onClick);
+    return () => {
+      window.removeEventListener(openPreferencesEvent, openPreferences);
+      document.removeEventListener("click", onClick);
+    };
   }, []);
 
-  if (!measurementId) return null;
+  if (!measurementId || !publicPaths.includes(pathname) || (!reviewing && preference)) return null;
+
+  const choose = (value) => {
+    setAnalyticsPreference(value);
+    setReviewing(false);
+  };
 
   return (
-    <>
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`} strategy="afterInteractive" />
-      <Script id="ga4" strategy="afterInteractive">
-        {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}window.gtag=gtag;gtag('js',new Date());gtag('config','${measurementId}',{send_page_view:false});`}
-      </Script>
-    </>
+    <aside className="analytics-preferences" aria-label="Analytics preferences">
+      <div>
+        <strong>Optional analytics</strong>
+        <p>Allow analytics to help us understand how visitors use CutPro’s website. <Link href="/privacy">Privacy Policy</Link></p>
+      </div>
+      <div className="analytics-preferences-actions">
+        <button className="button button-outline" type="button" onClick={() => choose("denied")}>Decline analytics</button>
+        <button className="button button-primary" type="button" onClick={() => choose("granted")}>Allow analytics</button>
+      </div>
+    </aside>
   );
 }
-

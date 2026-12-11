@@ -520,3 +520,14 @@ fieldset { margin: 26px 0; padding: 0; border: 0; }
 .article-body a:not(.button), .article-links a { color: var(--forest-700); text-decoration: underline; text-underline-offset: .17em; }
 .article-resource-links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
 .article-contact { padding: clamp(20px, 5vw, 34px); border-radius: 6px; }
+
+
+.analytics-preferences { position: fixed; z-index: 90; right: 20px; bottom: 20px; left: 20px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; width: fit-content; max-width: min(740px, calc(100% - 40px)); margin-inline: auto; padding: 16px; color: var(--forest-950); background: var(--paper); border: 1px solid var(--line); border-radius: 6px; box-shadow: var(--shadow); }
+.analytics-preferences p { margin: 4px 0 0; font-size: .9rem; }
+.analytics-preferences a, .analytics-preferences-link { text-decoration: underline; text-underline-offset: .2em; }
+.analytics-preferences-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.analytics-preferences-link { padding: 0; color: inherit; background: none; border: 0; cursor: pointer; }
+.footer-bottom div { flex-wrap: wrap; }
+@media (max-width: 760px) {
+  .analytics-preferences { bottom: calc(72px + env(safe-area-inset-bottom)); }
+}

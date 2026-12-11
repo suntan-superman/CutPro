@@ -1,4 +1,4 @@
-import { Suspense } from "react";
+import sitemap from "./sitemap";
 import "./globals.css";
 import { business } from "@/data/business";
 import SiteChrome from "@/components/layout/SiteChrome";
@@ -29,7 +29,7 @@ export default function RootLayout({ children }) {
       <body>
         <JsonLd data={localBusinessJsonLd()} />
         <SiteChrome>{children}</SiteChrome>
-        <Suspense><Analytics /></Suspense>
+        <Analytics origin={new URL(business.canonicalUrl).origin} publicPaths={sitemap().map(({ url }) => new URL(url).pathname)} />
       </body>
     </html>
   );

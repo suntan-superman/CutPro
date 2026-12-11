@@ -157,7 +157,7 @@ export default function EstimateForm() {
       clearObjectUrls();
       setPhotos([]);
       uploadDraft.current = null;
-      trackEvent("estimate_submit", { lead_reference: result.reference });
+      if (!result.duplicate) trackEvent("estimate_submit");
     } catch (error) {
       if (error.status === 410) {
         uploadDraft.current = null;

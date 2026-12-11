@@ -2,6 +2,7 @@ import Link from "next/link";
 import { business, primaryNavigation } from "@/data/business";
 import { services } from "@/data/services";
 import { PhoneIcon, TreeMark } from "@/components/ui/Icons";
+import AnalyticsPreferencesButton from "@/components/analytics/AnalyticsPreferencesButton";
 
 export default function Footer() {
   return (
@@ -32,7 +33,7 @@ export default function Footer() {
       </div>
       <div className="shell footer-bottom">
         <p>© {new Date().getFullYear()} {business.name}. All rights reserved.</p>
-        <div><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link></div>
+        <div><Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><AnalyticsPreferencesButton /></div>
       </div>
     </footer>
   );

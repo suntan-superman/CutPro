@@ -23,8 +23,13 @@ export default function ContactForm() {
     try {
       const response = await fetch("/api/contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...fields, submissionToken, startedAt, turnstileToken }) });
       const result = await response.json();
-      if (!response.ok) { setErrors(result.errors || {}); throw new Error(result.message || "Your message could not be sent."); }
-      setStatus("success"); setMessage(`Your message was saved as ${result.reference}. CutPro can follow up using the details you provided.`); trackEvent("contact_submit", { lead_reference: result.reference });
+      if (!response.ok || result.ok !== true) {
+        setErrors(result.errors || {});
+        throw new Error(result.message || "Your message could not be sent.");
+      }
+      setStatus("success");
+      setMessage(`Your message was saved as ${result.reference}. CutPro can follow up using the details you provided.`);
+      if (result.duplicate === false) trackEvent("generate_lead");
     } catch (error) { setStatus("error"); setMessage(error.message); }
   };
 

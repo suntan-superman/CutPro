@@ -1,5 +1,97 @@
 export const articles = [
   {
+    "slug": "winter-tree-care-bakersfield",
+    "title": "Winter Tree Care in Bakersfield: What Homeowners Should Know",
+    "description": "Use this Bakersfield winter tree care checklist to prepare for wind, recognize storm damage, plan appropriate pruning and know when to request an assessment.",
+    "published": "2026-12-16",
+    "intro": "Winter is a good time to take a fresh look at the trees around your home. Bare branches make the structure of a deciduous tree easier to see, and a windy or rainy day can reveal a problem that went unnoticed in summer. Start with a walk around the property from a safe distance. Decide what can wait for a planned visit and what needs prompt attention.",
+    "sections": [
+      {
+        "title": "Before the next wind event, look at what the tree could hit",
+        "paragraphs": [
+          "From the ground, look at branches over the driveway, roof, walkway and play area. Compare the tree with an older photo if you have one. A longstanding lean calls for a different conversation from a change that appeared after wind or rain. You can also move vehicles and outdoor furniture out from under a suspicious branch if you can do so without entering the area under it.",
+          "Look for a hanging limb, a fresh split where large branches meet, or soil lifting and cracking near the roots. Keep people and pets away from the affected area and ask for an assessment. If a branch or tree is in contact with a power line, stay away and contact the utility. Call 911 if there is an immediate threat to life or a downed line."
+        ]
+      },
+      {
+        "title": "After wind or rain, check for changes from a safe distance",
+        "paragraphs": [
+          "Once conditions settle, take another look from a safe location. Small fallen twigs and a large limb caught in the canopy call for different responses. A new lean, a crack opening in the trunk or soil lifting around the base can indicate instability. Avoid walking underneath to get a closer look. A photo from a safe spot can help when you call about new damage.",
+          "Imagine a Bakersfield homeowner who notices a split limb above the only path to the front door after a windy night. The first step is to keep people off that path. A tree professional can then assess whether the damage is confined to the limb or has affected a larger branch union or the trunk."
+        ],
+        "resources": [
+          "emergency-tree-service",
+          "signs-a-tree-may-need-removal"
+        ]
+      },
+      {
+        "title": "Use winter visibility to plan pruning for the right trees",
+        "paragraphs": [
+          "UC Cooperative Extension’s Bakersfield-area schedule lists winter pruning for fruit and shade trees. Use it as a starting point. The species, its condition, and the purpose of pruning still matter. For example, pruning a tree that flowers on last year’s growth may remove the coming season’s buds. An evergreen also needs its own assessment.",
+          "Ask what each cut would accomplish, such as removing a broken branch, improving structure in a young tree or providing clearance. Avoid topping or stripping large sections of healthy foliage to prepare for wind. Planned pruning and urgent hazard assessment are separate jobs. A damaged limb over a frequently used area warrants attention even if routine pruning would normally wait."
+        ],
+        "resources": [
+          "tree-trimming",
+          "best-time-to-trim-trees-bakersfield"
+        ]
+      },
+      {
+        "title": "Check irrigation and protect the roots",
+        "paragraphs": [
+          "Adjust irrigation to rainfall, soil moisture and the needs of the particular tree. A young tree’s root zone can dry out in a stretch without rain, while another part of the property may stay wet because of clay soil, a leaky emitter or roof runoff. Check the soil before watering on a fixed schedule.",
+          "Keep construction traffic, trenching and stored materials away from the root area where feasible. If a hardscape or utility project is coming, discuss root protection while the work can still be moved. Mention recent digging or paving when you request a tree assessment, especially if you have noticed movement."
+        ]
+      },
+      {
+        "title": "What to share when you request a professional assessment",
+        "paragraphs": [
+          "Give the tree’s location, what changed and when, whether access is blocked, and what could be affected if a limb falls. Mention service wires or utility lines nearby. Ask whether the issue appears to involve one branch, the trunk or the roots, and what options the assessor sees. Depending on what they find, options can include targeted pruning, monitoring or removal."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is it normal for a Bakersfield shade tree to lose its leaves in winter?",
+        "Many deciduous trees lose their leaves as part of dormancy. Look for changes in structure such as fresh cracks, hanging limbs or soil movement when deciding whether to get help."
+      ],
+      [
+        "Should I prune every tree before winter winds?",
+        "Choose pruning based on the tree species, condition and the particular branch or clearance issue. Ask for an assessment if you see a structural concern, especially above a busy area."
+      ],
+      [
+        "Can I wait until spring to deal with a broken branch?",
+        "For a hanging branch, newly cracked trunk or possible root movement, keep people clear and arrange an assessment promptly. Routine pruning can often be scheduled around the tree’s needs."
+      ],
+      [
+        "Should I keep watering my trees in winter?",
+        "Check recent rainfall and the soil around the roots. Established and newly planted trees can have different needs, and a wet root zone generally needs time to drain before the next irrigation."
+      ],
+      [
+        "Who do I call about a branch on a power line?",
+        "Stay clear of the branch, line and anything touching them. Contact the utility, and call 911 for a downed line or immediate danger."
+      ]
+    ],
+    "sources": [
+      [
+        "UC Cooperative Extension, Bakersfield-area landscape care schedule",
+        "https://ucanr.edu/county/kern-county/schedule-cultural-practices-landscape-horticulture"
+      ],
+      [
+        "UC Integrated Pest Management, wind damage in landscapes",
+        "https://ipm.ucanr.edu/home-and-landscape/wind/"
+      ],
+      [
+        "International Society of Arboriculture, managing hazards and risk",
+        "https://www.treesaregood.org/Tree-Owner-Resources/Managing-Hazards-and-Risk"
+      ],
+      [
+        "PG&E, electric safety and downed lines",
+        "https://www.pge.com/en/outages-and-safety/safety/electric-safety.html"
+      ]
+    ],
+    "cta": "Contact CutPro Tree Service to discuss winter tree care or storm damage."
+  },
+  {
     "slug": "best-time-to-trim-trees-bakersfield",
     "title": "When Is the Best Time to Trim Trees in Bakersfield, California?",
     "description": "Learn when to schedule tree trimming in Bakersfield, how species and summer heat affect pruning, and when damaged branches need a prompt professional assessment.",

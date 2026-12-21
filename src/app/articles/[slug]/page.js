@@ -76,7 +76,7 @@ export default async function ArticlePage({ params }) {
         </section>
         <section className="article-contact section-cream">
           <h2>{article.cta}</h2>
-          <Link className="button button-primary" href="/contact">Contact CutPro</Link>
+          <Link className="button button-primary" href={article.ctaHref || "/contact"}>{article.ctaLabel || "Contact CutPro"}</Link>
         </section>
         <nav aria-label="Related tree care guides">
           <h2>More tree care guidance</h2>

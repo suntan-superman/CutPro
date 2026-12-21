@@ -1,5 +1,113 @@
 export const articles = [
   {
+    "slug": "prepare-property-professional-tree-removal-bakersfield",
+    "title": "How to Prepare Your Property for Professional Tree Removal",
+    "description": "Prepare for professional tree removal in Bakersfield or Kern County. Plan crew access, identify utilities, keep people clear and agree on debris and stump work.",
+    "published": "2026-12-21",
+    "intro": "Once a tree professional has assessed the tree and removal is planned, your part is to help the crew understand the property. Confirm how they will get in, what needs to be moved, who could enter the area and what should be left after cleanup. The crew determines how to perform the work and where it is safe for people to be.",
+    "sections": [
+      {
+        "title": "Walk through crew access before the appointment",
+        "paragraphs": [
+          "Tell the crew where the tree sits and how they can reach it from the street, driveway or alley. A Bakersfield property may have a narrow side gate, a shared driveway or landscaping close to the only access route. A yard elsewhere in Kern County may have a longer approach, an unpaved drive or a gate that needs to be opened by someone on site. Describe these constraints when you request an estimate. Ask where the crew plans to stage equipment and whether parking or access needs to be arranged.",
+          "For example, if a backyard tree is accessible only through a side gate next to a neighbor’s fence, mention the gate width and any steps or turns. A photo from a safe location can help show the approach. Ask whether the proposed route crosses a neighbor’s driveway or a shared space, and arrange permission before the visit. Let the crew decide which access route and equipment are suitable."
+        ],
+        "resources": [
+          "tree-removal",
+          "signs-a-tree-may-need-removal"
+        ]
+      },
+      {
+        "title": "Clear vehicles and belongings from the agreed areas",
+        "paragraphs": [
+          "Ask the crew which spaces need to be clear and for how long. Move cars, trailers and other vehicles before the appointment so the crew can reach the property and so you can leave without crossing the work area. Move portable furniture, grills, toys, planters and hoses if you can do so from a safe area. Tell the crew about items you cannot move, such as a shed, pool equipment, raised beds or an outdoor kitchen.",
+          "At a commercial or multi-unit property, tell occupants which parking spaces and entrances may be unavailable. Decide how deliveries will be handled during the appointment. If an item is beneath a damaged tree or near a line, leave it in place and tell the crew. A supervisor can explain what can be accessed safely."
+        ]
+      },
+      {
+        "title": "Point out structures and utilities",
+        "paragraphs": [
+          "Describe the roof, windows, fences, driveway, pool and other features near the tree or on the proposed access route. From a safe position, point out overhead electric and communication lines, service drops, irrigation equipment and any known buried utilities or private systems. Give the crew any plans or records you already have. Ask how the provider will confirm utility locations and who will arrange any necessary coordination.",
+          "Keep away from a branch, tree or debris that touches a power line. Contact the utility for guidance. If there is a downed line or an immediate danger, stay away and call 911. PG&E advises that work near its overhead lines requires line-clearance-qualified personnel. If the work includes stump grinding or other ground disturbance, ask who is responsible for checking the applicable utility marking requirements and private lines before the work begins.",
+          "If the plan may affect a public sidewalk, street or right of way, ask which public agency controls it and who will verify any needed permissions or access arrangements. A property owner can flag the concern without making assumptions about which permits apply."
+        ],
+        "resources": [
+          "winter-tree-care-bakersfield"
+        ]
+      },
+      {
+        "title": "Plan where children, pets and visitors will stay",
+        "paragraphs": [
+          "Ask the supervisor how the crew will identify the work area and when it can be reopened. Keep children and pets indoors or elsewhere away from work and equipment. Make a plan for a pet that normally uses the yard. On a shared property, let tenants or other users know which gates or walkways to avoid and how to reach an entrance that remains available.",
+          "If someone needs to talk to the crew while it is working, contact the designated person from outside the area. Wait for the crew to confirm that an area is clear before walking through to retrieve anything."
+        ]
+      },
+      {
+        "title": "Agree on what happens to the debris and stump",
+        "paragraphs": [
+          "Ask whether the estimate includes hauling limbs, logs and chips, whether some wood can be left where you specify, and how much cleanup is included. Clarify where material can be staged without blocking a driveway or gate. A crew may finish the removal and return later for another part of the agreed work, so ask what the property should look like at the end of each visit.",
+          "Ask if stump grinding is part of the removal estimate or a separate service. Discuss which stump is included, where grindings will go, what surface will remain and whether you need to make a separate plan for soil or landscaping afterward. If you expect to use the area for a fence or new plantings, describe the project early so the crew can explain what the scope will accomplish."
+        ],
+        "resources": [
+          "stump-grinding"
+        ]
+      },
+      {
+        "title": "Ask these questions before the crew starts",
+        "bullets": [
+          "Which tree and services are included in the written estimate?",
+          "Where will the crew enter, park and stage equipment?",
+          "Which gates, parking spaces, walkways and entrances need to stay clear?",
+          "Who will handle site permissions or utility coordination if needed?",
+          "Will logs, chips, the stump and any grindings be removed or left?",
+          "Who is the point of contact if conditions or the scope change?"
+        ]
+      },
+      {
+        "title": "Know what to expect on the day of removal",
+        "paragraphs": [
+          "The crew should confirm the tree, access route, nearby features and agreed scope when it arrives. Expect equipment noise and temporary limits on access. Conditions such as wind, vehicle access or a newly discovered utility concern can affect the schedule. Let the supervisor explain any changes before the work proceeds, especially if they affect your property or the agreed estimate.",
+          "At the end, ask the crew to confirm when you can use the area again. Review debris, the stump and any follow-up work against the written scope from a safe position. If anything differs, ask the point of contact to explain what was done and what comes next."
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Do I have to stay home while the tree is removed?",
+        "Ask the crew before the appointment. Someone may need to confirm access or scope. Agree on how the supervisor can reach you if conditions change."
+      ],
+      [
+        "Should I move everything under the tree before the crew arrives?",
+        "Move items only from accessible, safe areas agreed with the crew. Leave anything beneath an unstable limb or near a utility line and point it out during planning."
+      ],
+      [
+        "Does tree removal automatically include the stump?",
+        "Check the written estimate. Ask about grinding, grindings and cleanup so you know how the area will be left."
+      ],
+      [
+        "What if the tree is close to a utility line?",
+        "Stay clear, notify the tree company during planning and contact the utility for guidance. Keep people away from a downed line and call 911."
+      ]
+    ],
+    "sources": [
+      [
+        "PG&E, trees and power lines",
+        "https://www.pge.com/en/outages-and-safety/safety/vegetation-management.html"
+      ],
+      [
+        "PG&E, electric safety and downed lines",
+        "https://www.pge.com/en/outages-and-safety/safety/electric-safety.html"
+      ],
+      [
+        "PG&E, call 811 before digging",
+        "https://www.pge.com/en/newsroom/safety-action-center/safety-resources/call-811-before-you-dig-on-your-property.html"
+      ]
+    ],
+    "cta": "Request a tree removal estimate for your Bakersfield or Kern County property.",
+    "ctaHref": "/free-estimate",
+    "ctaLabel": "Request a free estimate"
+  },
+  {
     "slug": "winter-tree-care-bakersfield",
     "title": "Winter Tree Care in Bakersfield: What Homeowners Should Know",
     "description": "Use this Bakersfield winter tree care checklist to prepare for wind, recognize storm damage, plan appropriate pruning and know when to request an assessment.",

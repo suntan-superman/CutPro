@@ -1,5 +1,108 @@
 export const articles = [
   {
+    "slug": "storm-damaged-trees-bakersfield",
+    "title": "How to Identify Storm-Damaged Trees in Bakersfield",
+    "description": "Recognize storm damage in Bakersfield trees from a safe distance. Learn what broken limbs, fresh trunk splits and shifting roots mean for your next call.",
+    "published": "2026-12-23",
+    "intro": "After wind or heavy rain in Bakersfield, a tree can look intact from the street and still have a damaged branch, trunk or root system. Start by keeping people away from anything that could fall. Then look for changes from a safe location and decide whether to call emergency services, the utility or a tree professional.",
+    "sections": [
+      {
+        "title": "Decide whether anyone is in immediate danger",
+        "paragraphs": [
+          "Before looking for damage, consider where the tree or a large branch could land. Keep children, pets, customers and employees out of that area. If the only path to a parked car, side gate or front door runs underneath a damaged tree, leave the car or gate alone and use a different route if one is safely available. From a safe place, warn anyone who might enter. Avoid setting barriers where you would have to step into the area you are trying to keep clear.",
+          "If you see a downed or sparking power line, move away and call 911 from a safe location, then notify the electric utility. Treat a branch touching a wire, a fence touching a downed line or anything in contact with it as dangerous. Stay away even if the wire is quiet. Call 911 for immediate threats to people, including injuries or entrapment. A routine estimate request is for situations where the immediate hazard has been addressed or people can stay safely away."
+        ]
+      },
+      {
+        "title": "Look for broken or suspended limbs",
+        "paragraphs": [
+          "From a clear vantage point, look for branches hanging at an unusual angle, pale exposed wood and a long strip of torn bark. A large limb can break and remain caught in another branch. A branch touching the roof may be hard to see from the front of the property, and the visible end may be smaller than the damaged section. Check only from places you can reach without going under the canopy or into a fall zone.",
+          "Small twigs on the lawn and a large branch caught over the driveway warrant different responses. Keep the driveway clear of people if the latter is possible. Do not climb the tree, use a ladder to look closer or try to pull the branch down. Ask for a professional inspection to determine which parts failed and whether targeted pruning could address the damage safely."
+        ],
+        "resources": [
+          "tree-trimming"
+        ]
+      },
+      {
+        "title": "Compare a new lean with the ground around the trunk",
+        "paragraphs": [
+          "A tree that appears to have leaned since the storm deserves prompt attention, especially when its angle has changed toward a structure, parking area or sidewalk. An older photo can help establish whether the lean is new. Fresh cracks in the soil, roots visible where they were previously buried, or lifted ground on one side of the trunk may indicate movement at the base. The group of soil and roots that can lift together is sometimes called the root plate.",
+          "Rain can saturate soil and reduce the support available to the roots, particularly when high winds load the canopy. Standing water alone does not tell you the tree is unstable. In a Bakersfield yard, soil next to a low spot, an irrigation line or a roof outlet may stay wet while the surface elsewhere dries. Mention ponding and any recent digging or construction near the tree when you call. Do not step onto lifting ground or try to push a leaning tree back into place."
+        ]
+      },
+      {
+        "title": "Check for split trunks and damage you cannot see clearly",
+        "paragraphs": [
+          "Look from a distance for a fresh crack that runs down the trunk, a split where two large stems meet, or a gap that was not visible before the storm. Freshly exposed wood or a branch no longer sitting in its usual position are reasons to arrange an inspection. A visible split could extend farther than you can see, especially when limbs and leaves hide the branch union.",
+          "An upright tree can still have cracks high in the canopy, partially torn limbs or roots that shifted beneath the surface. A clear view from one side is only an observation. Let a qualified tree professional check the structure, tree condition, nearby targets and options. The assessment may point to pruning, monitoring or removal depending on what was damaged and what the tree could hit."
+        ],
+        "resources": [
+          "signs-a-tree-may-need-removal",
+          "tree-removal"
+        ]
+      },
+      {
+        "title": "Tell the professional what changed and who could be affected",
+        "paragraphs": [
+          "If it is safe to take photos, use zoom and include the whole tree, the damaged area and the property feature you are concerned about. Give the address and describe whether the tree affects a driveway, a frequently used path, a shared fence or an occupied structure. At a Kern County business or rental property, tell tenants or staff which access points are affected and who is coordinating the response.",
+          "For example, a homeowner notices a narrow soil crack and a new lean toward a detached garage after rain. They keep people away from the garage and take a photo from a safe spot. When requesting an assessment, they mention recent trenching on that side of the yard and ask how the crew can reach the tree. If removal is recommended, wait for the crew to identify where vehicles, belongings and people can safely be moved."
+        ],
+        "resources": [
+          "prepare-property-professional-tree-removal-bakersfield"
+        ]
+      },
+      {
+        "title": "Keep the area out of use while you wait for an assessment",
+        "paragraphs": [
+          "Reopening a path or parking spot is a separate decision from scheduling tree work. The rain stopping, a broken branch staying in place or soil looking dry on the surface does not settle the structural question. Keep the affected area clear until the responsible utility or tree professional determines what can safely be used. If the condition changes or immediate danger develops, stay away and contact the appropriate emergency service.",
+          "If a public sidewalk or street is affected and nobody is in immediate danger, notify the local agency responsible for the right-of-way. Tell the tree professional about shared access and utility equipment when arranging the visit. Ask how they would protect nearby property if work is needed."
+        ],
+        "resources": [
+          "winter-tree-care-bakersfield"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Does a leaning tree always need to come down?",
+        "A longstanding lean and a sudden change are different observations. A professional assessment considers when it developed, whether the ground moved, the tree’s structure and what could be struck."
+      ],
+      [
+        "Can I inspect a split trunk up close if the wind has stopped?",
+        "Stay outside the area where the tree or its branches could fall. Look from a safe place and leave a close inspection to a tree professional."
+      ],
+      [
+        "Could a tree look normal and still have damage?",
+        "Yes. The canopy can hide a crack or a partly broken limb, and some root movement is below ground. Share any fresh changes or fallen limbs even if you cannot see the source."
+      ],
+      [
+        "What should I do if a branch is touching a power line?",
+        "Stay away from the branch, line and anything touching them. Contact the utility from a safe location. Call 911 for a downed or sparking line or an immediate threat to people."
+      ],
+      [
+        "Can pruning address storm damage?",
+        "An assessment may find that a damaged branch can be removed while preserving the tree. Damage to the trunk or roots can change the available options."
+      ]
+    ],
+    "sources": [
+      [
+        "UC Integrated Pest Management, wind damage in landscapes",
+        "https://ipm.ucanr.edu/home-and-landscape/wind/"
+      ],
+      [
+        "University of Minnesota Extension, assessing damaged trees",
+        "https://extension.umn.edu/about/our-stories/news/yard-and-garden-news/how-to-assess-and-care-for-damaged-trees"
+      ],
+      [
+        "PG&E, reporting electric hazards",
+        "https://www.pge.com/en/contact-us/report-an-issue/report-electric-issue.html"
+      ]
+    ],
+    "cta": "If people can stay clear of the hazard, contact CutPro Tree Service to discuss the damage and request an estimate.",
+    "ctaHref": "/free-estimate",
+    "ctaLabel": "Request an estimate"
+  },
+  {
     "slug": "prepare-property-professional-tree-removal-bakersfield",
     "title": "How to Prepare Your Property for Professional Tree Removal",
     "description": "Prepare for professional tree removal in Bakersfield or Kern County. Plan crew access, identify utilities, keep people clear and agree on debris and stump work.",
@@ -129,7 +232,8 @@ export const articles = [
         ],
         "resources": [
           "emergency-tree-service",
-          "signs-a-tree-may-need-removal"
+          "signs-a-tree-may-need-removal",
+          "storm-damaged-trees-bakersfield"
         ]
       },
       {

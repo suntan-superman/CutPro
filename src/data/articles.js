@@ -1,5 +1,107 @@
 export const articles = [
   {
+    "slug": "dead-or-dormant-tree-winter-bakersfield",
+    "title": "How to Tell if a Tree Is Dead or Dormant in Winter",
+    "description": "Tell normal winter dormancy from possible tree stress in Bakersfield. Observe buds, bark and branch patterns and know when to arrange a tree assessment.",
+    "published": "2026-12-27",
+    "intro": "A bare tree in a Bakersfield yard can be following its normal winter cycle. A tree that has lost a branch or has a new trunk split needs a different response. Start with the species, the pattern of change, and what you can see from a safe spot on the ground.",
+    "sections": [
+      {
+        "title": "Start with what the tree normally does in winter",
+        "paragraphs": [
+          "Deciduous trees shed leaves and slow visible growth during the dormant season. A familiar shade tree or fruit tree can look bare across the entire canopy while its buds remain closed. If the tree lost leaves around its usual time and the canopy still has the same shape, compare it with photos from previous winters. A healthy dormant tree may have small or hard-to-see buds, so their appearance will depend on the species and time of year.",
+          "The local growing calendar from UC Cooperative Extension shows dormant-season tree care in Kern County. A mild afternoon does not mean every tree should leaf out, and two different species on the same block may wake at different times. A fair comparison is with the same kind of tree in similar conditions, or with the tree’s own past growth. If you are unsure what kind you have, share an older photo of its leaves or flowers when you ask for an assessment."
+        ],
+        "resources": [
+          "best-time-to-trim-trees-bakersfield"
+        ]
+      },
+      {
+        "title": "Expect a different pattern from evergreens",
+        "paragraphs": [
+          "Most evergreen trees retain foliage through the winter, though they still shed older leaves or needles. Look at where the change is appearing. On some pines, yellowing of older needles toward the inside can be seasonal while newer growth at the tips stays intact. Widespread browning of newer growth, one side turning a different color, or entire branches declining deserves a closer review. The pattern provides a clue about where to look, with no single color proving that a tree is dead.",
+          "Cold injury can complicate what you see. UC Integrated Pest Management describes how frost and freeze injury on citrus can look like other problems and how the extent of injury may be clearer later. An evergreen in a low, exposed part of the yard may behave differently from one near a wall. Share the date the symptoms appeared and whether they followed a cold spell. A qualified tree professional can evaluate the type of tree and whether it is reasonable to watch for new growth."
+        ]
+      },
+      {
+        "title": "Look for buds, bark changes and uneven dieback from the ground",
+        "paragraphs": [
+          "Without entering a fall zone or reaching up into the tree, notice whether visible twigs have buds and whether the change covers the whole canopy or just a few limbs. Buds on several branches at a similar stage can fit a normal dormant pattern. One section remaining bare when the rest of the same tree resumes growth can point to localized damage. Small twigs shed from a tree and a large branch visibly out of alignment should be recorded as different observations.",
+          "Look for new changes in bark, such as a sunken area, oozing or a crack, and note whether bark loss is on one limb or near the main trunk. Some trees naturally shed bark, and some old marks remain stable for years. Fresh exposed wood, a new split or an expanding damaged area matters more than an unfamiliar texture. A photo from a safe spot and an older comparison can help a professional distinguish tree condition from ordinary bark features.",
+          "A single branch can die while the rest of a tree is alive. A branch can also have living tissue while the tree has a significant structural problem. Resist the urge to peel bark, break twigs, climb, or cut a branch to make the call yourself. Keep people away when a limb or section could fall and let a professional examine the parts that are hard to see."
+        ],
+        "resources": [
+          "signs-a-tree-may-need-removal"
+        ]
+      },
+      {
+        "title": "Use Bakersfield growing conditions as context",
+        "paragraphs": [
+          "Winter observations can reflect what happened before leaf fall. A dry stretch, a broken irrigation line, recent digging or a change in drainage can affect what the tree looks like later. In a Bakersfield yard, tell the assessor whether the concern is on the side near new paving, a low area where water collects, or an exposed side of the property. Check whatever irrigation or repair records you have instead of guessing at a cause from the canopy alone.",
+          "For example, a homeowner sees an evenly bare fruit tree that looked the same last winter and a neighboring tree whose upper branches thinned before leaf drop. The evenly bare tree may only need routine observation. The second tree’s earlier decline gives the professional a separate question to investigate. The comparison is about each tree’s history and species rather than how green the yard looks on one particular day."
+        ],
+        "resources": [
+          "winter-tree-care-bakersfield"
+        ]
+      },
+      {
+        "title": "Know when to arrange a prompt assessment",
+        "paragraphs": [
+          "Arrange professional help promptly if you see a newly leaning trunk, ground lifting around the base, a fresh split, or a broken branch hanging above a place people use. Do not wait for spring leaves to answer a structural safety question. Keep people, pets and vehicles clear of the affected area. Do not climb the tree or try to cut or pull down a suspended limb. If a line is down or sparking, stay away, call 911 from a safe place and notify the electric utility. Keep clear of a tree or anything touching a wire.",
+          "An assessment can also make sense without an immediate hazard if a large part of the canopy failed to leaf out when expected, dieback has increased over time, or a tree close to a structure has changed substantially. Share when you noticed it, what parts are affected, and whether there has been recent wind, cold, excavation or a change in watering. The professional can evaluate whether monitoring, targeted trimming or removal is appropriate."
+        ],
+        "resources": [
+          "storm-damaged-trees-bakersfield",
+          "tree-trimming",
+          "tree-removal"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Is a leafless tree in winter always dormant?",
+        "A deciduous tree may be leafless as part of its normal cycle. Check the species, the timing and whether there are new signs of dieback or structural damage."
+      ],
+      [
+        "Can one brown branch mean the entire tree is dying?",
+        "One branch may be affected while most of the tree remains healthy. Its position, recent changes and what it could strike are reasons to consider an assessment."
+      ],
+      [
+        "Should I wait to see if a tree leafs out?",
+        "Monitoring can be reasonable when the tree shows its usual seasonal pattern and you see no structural concerns. Get prompt help for a hanging branch, new lean or trunk split."
+      ],
+      [
+        "Can I tell whether a branch is alive by looking at its bark?",
+        "Bark can offer clues, but appearance alone cannot confirm a branch’s condition. Look for changes and let a professional examine a concerning limb safely."
+      ]
+    ],
+    "sources": [
+      [
+        "UC Cooperative Extension Kern County, landscape care schedule",
+        "https://ucanr.edu/county/kern-county/schedule-cultural-practices-landscape-horticulture"
+      ],
+      [
+        "UC Integrated Pest Management, stem cankers and dieback",
+        "https://ipm.ucanr.edu/home-and-landscape/stem-cankers-and-dieback/"
+      ],
+      [
+        "UC Integrated Pest Management, frost and freeze injury to citrus",
+        "https://ipm.ucanr.edu/home-and-landscape/freezing-and-frost-damage-to-citrus/"
+      ],
+      [
+        "University of Minnesota Extension, pine needle drop patterns",
+        "https://apps.extension.umn.edu/garden/diagnose/plant/evergreen/pine/needlesdrop.html"
+      ],
+      [
+        "PG&E, reporting electric hazards",
+        "https://www.pge.com/en/contact-us/report-an-issue/report-electric-issue.html"
+      ]
+    ],
+    "cta": "If you are unsure what changed or the tree is near an area people use, contact CutPro Tree Service to discuss an assessment and request an estimate.",
+    "ctaHref": "/free-estimate",
+    "ctaLabel": "Request an estimate"
+  },
+  {
     "slug": "storm-damaged-trees-bakersfield",
     "title": "How to Identify Storm-Damaged Trees in Bakersfield",
     "description": "Recognize storm damage in Bakersfield trees from a safe distance. Learn what broken limbs, fresh trunk splits and shifting roots mean for your next call.",
@@ -244,7 +346,8 @@ export const articles = [
         ],
         "resources": [
           "tree-trimming",
-          "best-time-to-trim-trees-bakersfield"
+          "best-time-to-trim-trees-bakersfield",
+          "dead-or-dormant-tree-winter-bakersfield"
         ]
       },
       {

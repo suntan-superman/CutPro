@@ -1,5 +1,111 @@
 export const articles = [
   {
+    "slug": "prepare-trees-for-spring-bakersfield",
+    "title": "How to Prepare Your Trees for Spring in Bakersfield",
+    "description": "Get Bakersfield trees ready for spring. Check for winter damage, plan species-appropriate pruning, review irrigation and use a seasonal tree-care checklist.",
+    "published": "2026-12-29",
+    "intro": "Late winter is a useful time to review the trees around your Bakersfield home or business. A bare canopy can make changes easier to see, and an irrigation check can uncover problems before the next dry stretch. Start with a walk from safe ground. Then decide what you can monitor, what you can maintain at ground level and which concerns need professional attention.",
+    "sections": [
+      {
+        "title": "Walk the property after winter weather",
+        "paragraphs": [
+          "Look from a place outside the area a branch could hit. Compare the tree’s shape with older photos if you have them. Note broken or hanging limbs, freshly exposed wood at a branch junction, visible splits and a new lean. Look for changed ground near the base, such as soil that has lifted on one side. A tree next to a driveway or a storefront deserves particular attention when a damaged limb could reach people or vehicles.",
+          "Separate a small amount of fallen material from a visible change in the structure. An old pruning scar, naturally peeling bark or a leafless canopy may be part of the tree’s usual appearance. A branch hanging after a storm, a fresh split or movement at the base needs a prompt professional assessment. Keep people, pets and vehicles away from the affected area. A photograph from a safe spot and the date you noticed the change are more useful than getting close enough to investigate it yourself."
+        ],
+        "resources": [
+          "storm-damaged-trees-bakersfield",
+          "dead-or-dormant-tree-winter-bakersfield"
+        ]
+      },
+      {
+        "title": "Plan pruning around the species and purpose",
+        "paragraphs": [
+          "Start by identifying the tree and deciding what the work should accomplish. For a deciduous shade tree, winter dormancy can make the branch framework easier to see. For a spring-flowering tree, some flowers may already be formed on older wood, so routine pruning before bloom could remove them. Fruit trees need decisions based on species and the way they bear fruit. Use the Kern County UC Cooperative Extension calendar as a starting point and ask about the intended work for your specific tree.",
+          "Evergreen trees also need species-specific plans. With cold-injured citrus, UC Integrated Pest Management advises allowing new growth to show the extent of injury before pruning damaged tissue. That timing applies to routine decisions about cold damage. A split branch or other safety concern warrants a separate assessment. Avoid choosing one trimming date for every tree on the property. Keep a short list of the species you know, what you want to change, and which trees you need help identifying.",
+          "Ask a tree professional what work is needed this season and what could wait. Describe clearances over paths or structures and any recent storm damage. Leave climbing, work at height and the handling of large or suspended branches to professionals. If a tree or branch is touching an electrical line, stay clear and contact the utility. For a downed or sparking line, move away, call 911 from a safe place and notify the utility."
+        ],
+        "resources": [
+          "best-time-to-trim-trees-bakersfield",
+          "tree-trimming"
+        ]
+      },
+      {
+        "title": "Check soil moisture before changing irrigation",
+        "paragraphs": [
+          "A wet surface tells you little about how far water reached, and the same watering schedule can behave differently in compacted soil or a bed that drains freely. Where it is safe to do so, look at the soil in several spots in the watering area after rain or an irrigation cycle. Observe whether water soaks in, pools in one spot or runs off onto pavement. At a site with a known irrigation problem, write down what changed and when.",
+          "Walk the irrigation zone at ground level and look for clogged outlets, broken lines or a sprinkler aimed at the trunk. UC IPM recommends supplying established trees around the outer canopy area and avoiding keeping the root collar wet. A recently planted tree needs attention to moisture around the root ball. Ask about the planting age, soil conditions and species before changing how often or how much you water. Follow current requirements from your local water provider.",
+          "A lawn and a mature tree sharing a zone can be a reason to review whether the tree receives suitable coverage. For example, an irrigated strip next to a Bakersfield parking lot can look damp while part of a tree’s root area stays dry under a narrow spray pattern. Check where the water goes and make a targeted adjustment with a qualified irrigation or tree professional if needed. Recheck after the next normal cycle."
+        ]
+      },
+      {
+        "title": "Refresh mulch without piling it against the trunk",
+        "paragraphs": [
+          "Organic mulch can help limit evaporation and weeds. Check the existing depth before adding more. A layer already in good condition may only need to be redistributed. Spread it in the bed and keep it back from the trunk. UC IPM recommends a clearance of at least six inches for organic mulch. Keep the base visible and avoid mounding mulch or soil over the root flare.",
+          "When you inspect the bed, note recent paving, trenching, soil fill or compacted areas. These details can matter when a canopy changes as growth resumes. Avoid digging or changing the grade around roots as part of cleanup. If you suspect root damage from recent work, share plans or dated photographs with the person assessing the tree."
+        ]
+      },
+      {
+        "title": "A Bakersfield spring tree-care checklist",
+        "paragraphs": [
+          "1. Inventory the trees near driveways, play areas, entrances and utility lines. Record their species if known and where a failing branch could land.",
+          "2. After windy or wet weather, look from safe ground for fresh cracks, hanging branches or changes around the trunk base. Keep the area clear and call for help if you see a hazard.",
+          "3. Decide what you hope to achieve with pruning. Ask about timing for each species, especially a spring-flowering or frost-damaged tree.",
+          "4. Check soil moisture and irrigation coverage. Look for pooling, runoff or damage to lines before adjusting the schedule.",
+          "5. Check mulch depth and pull excess mulch away from the trunk when it is safe to work there. Keep the root flare visible.",
+          "6. Revisit the same trees as buds open and new leaves appear. Save a photo and note the date. Arrange an assessment if new growth is uneven or the changes you recorded are getting worse."
+        ]
+      },
+      {
+        "title": "Know when to ask for a professional assessment",
+        "paragraphs": [
+          "Call promptly for a large suspended limb, a fresh trunk crack, a newly leaning tree or evidence that the ground shifted around the base. An assessment can also help with repeated branch loss, unexplained canopy thinning, recent construction around roots or concern about clearance above a well-used area. Share the timing, any irrigation or construction changes and what you noticed after winter. That gives the crew a clearer starting point for discussing monitoring, trimming or other appropriate work."
+        ],
+        "resources": [
+          "signs-a-tree-may-need-removal"
+        ]
+      }
+    ],
+    "faq": [
+      [
+        "Do all Bakersfield trees need pruning before spring?",
+        "Timing depends on species, condition and the purpose of the work. Ask about routine trimming for each tree and get prompt help for structural hazards."
+      ],
+      [
+        "Should I turn up the irrigation when buds open?",
+        "Check root-zone moisture and recent rain first. Adjust for tree age, soil, season and irrigation coverage."
+      ],
+      [
+        "What if I see a broken branch near a line?",
+        "Keep away from the branch and line and contact the utility. Call 911 from a safe place if a line is down or sparking. Leave the work to qualified crews."
+      ]
+    ],
+    "sources": [
+      [
+        "UC Cooperative Extension Kern County, landscape care schedule",
+        "https://ucanr.edu/county/kern-county/schedule-cultural-practices-landscape-horticulture"
+      ],
+      [
+        "UC Integrated Pest Management, irrigation of trees and shrubs",
+        "https://ipm.ucanr.edu/home-and-landscape/irrigation-of-trees-and-shrubs/"
+      ],
+      [
+        "UC Integrated Pest Management, mulches",
+        "https://ipm.ucanr.edu/home-and-landscape/mulches/"
+      ],
+      [
+        "UC Integrated Pest Management, frost and freeze injury to citrus",
+        "https://ipm.ucanr.edu/home-and-landscape/freezing-and-frost-damage-to-citrus/"
+      ],
+      [
+        "PG&E, reporting electric hazards",
+        "https://www.pge.com/en/contact-us/report-an-issue/report-electric-issue.html"
+      ]
+    ],
+    "cta": "Talk with CutPro Tree Service about preparing your property’s trees for spring.",
+    "ctaHref": "/free-estimate",
+    "ctaLabel": "Request an estimate"
+  },
+  {
     "slug": "dead-or-dormant-tree-winter-bakersfield",
     "title": "How to Tell if a Tree Is Dead or Dormant in Winter",
     "description": "Tell normal winter dormancy from possible tree stress in Bakersfield. Observe buds, bark and branch patterns and know when to arrange a tree assessment.",
